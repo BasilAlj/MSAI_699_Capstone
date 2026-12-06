@@ -1,0 +1,33 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Dataset files
+*.csv
+
+# Compressed archives
+*.zip
+
+# Duplicate supporting files
+data/candidate_datasets/Week6_Supporting_Files/
+
+# Sensitive configuration files
+.env
+.env.*
+
+# Video and audio recordings
+*.mp4
+*.m4a
+
+# Log files
+*.log
